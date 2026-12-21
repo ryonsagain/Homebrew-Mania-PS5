@@ -5,9 +5,9 @@ A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew,
 Developed by **Ryonsagain with AI assistance**.
 
 **Title ID:** PPSA99007  
-**Version:** v1.0.0 (planned public release)  
-**Status:** RC3B executable — hardware accepted and frozen; v1.0.0 publication candidates verified locally  
-**Target public launch:** As soon as publication requirements are satisfied
+**Version:** [v1.0.0](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.0)  
+**Status:** Public release (GitHub pre-release label), based on the hardware-tested RC3B executable  
+**Released:** December 21, 2026
 
 ## Features
 
@@ -21,19 +21,21 @@ Developed by **Ryonsagain with AI assistance**.
 - 1080p output
 - Cubezzzz — a spinning-cube Easter egg celebrating the original graphics prototype
 
-## Release candidate
+## Release and validation
 
 [RC3B validation](docs/releases/RC3B-validation.md) · [SHA-256 checksum](checksums/PPSA99007-Homebrew-Mania-PS5-RC3B-Cubezzzz.zip.sha256)
 
 ## Downloads and installation
 
-Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. Public downloads are pending.
+Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. Download the game and source review archive from the [v1.0.0 release](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.0).
 
+- [Download game ZIP](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0.zip)
+- [Download source review R2](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz)
 - [Installation guide](INSTALL.md)
 - [Publication candidate validation](docs/releases/v1.0.0-validation.md)
-- [Private source review R2 checksum](checksums/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz.sha256)
+- [Source review R2 checksum](checksums/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz.sha256)
 - [Final ZIP checksum](checksums/Homebrew-Mania-PS5-v1.0.0.zip.sha256)
-- [Draft release notes](docs/releases/v1.0.0-release-notes.md)
+- [Release notes](docs/releases/v1.0.0-launch-notes.md)
 - [Changelog](CHANGELOG.md)
 - [Build recovery guide](BUILD.md)
 - [Release checklist](RELEASE-CHECKLIST.md)

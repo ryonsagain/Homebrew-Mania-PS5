@@ -1,6 +1,6 @@
 # Homebrew Mania PS5 v1.0.0 release checklist
 
-Target: as soon as publication requirements are satisfied.
+Public release published December 21, 2026, with GitHub pre-release label.
 
 ## Completed
 
@@ -19,25 +19,31 @@ Target: as soon as publication requirements are satisfied.
 - [x] Preliminary targeted privacy screening performed on earlier staging revision
 - [x] Actual uploaded binary CRC, executable and libc identity, targeted runtime-data/PEM screening, current upstream audio identity comparison and candidate game-object source cross-reference (see [targeted final review](docs/releases/v1.0.0-targeted-review.md))
 
-## Before public release
+## Outstanding publication review and follow-up
 
 - [ ] Confirm complete corresponding source and usable build recipes; independent source-only build has not been demonstrated, and exact installed SDK provenance remains unverified
 - [ ] Resolve third-party asset redistribution permissions and finalize notices
 - [ ] Complete final publication privacy and proprietary-material review
 - [ ] Finalize source archive name and checksum after review
-- [ ] Finalize release notes (screenshots optional and deferred)
-- [ ] Upload verified release ZIP, checksum and corresponding source
-- [ ] Verify downloadable artifacts
+- [x] Public-format release notes prepared (screenshots optional and deferred)
+- [x] Verified game ZIP, source review R2 and both checksum sidecars publicly listed; corresponding-source completeness remains unverified
+- [x] Release asset digests verified against local artifacts via GitHub metadata; no independent anonymous re-download performed
 - [x] Developer requested public release on December 21, 2026; this records approval of the release intention, not independent clearance of source or asset rights.
 
 The developer reports that, when asking an upstream contributor for permission to use material from the contributor's project in the PS4 release, the contributor replied that GPL licensing covers everything. The developer also reports that the contributor updated the project's README and documentation after the PS4 launch. The conversation, contributor identity and scope have not been independently verified; music was not explicitly addressed. See THIRD_PARTY_NOTICES.md.
 
-The source candidate is private review material, not a certified corresponding-source distribution. Keep RC2 as fallback and preserve the accepted RC3B checkpoint. See [validation](docs/releases/v1.0.0-validation.md). Keep the repository private until publication requirements are resolved.
+The original superseded source candidate remains private. The public R2 source review archive is not a certified corresponding-source distribution. Keep RC2 as fallback and preserve the accepted RC3B checkpoint. See [validation](docs/releases/v1.0.0-validation.md). The developer proceeded with public release while the listed review limitations remain.
 
-## Private release draft
+## Release staging (historical)
 
 - [x] Private draft created with tag `v1.0.0` and all four attachments uploaded (December 21, 2026).
 - [x] GitHub asset SHA-256 digests match both locally verified archives and the expected checksum sidecar contents.
-- [x] Repository confirmed private and release confirmed unpublished.
+- [x] Repository was confirmed private and release unpublished during staging.
 
-This does not complete the public release checklist or certify the source archive. Do not upload the superseded source candidate or the protected recovery checkpoints.
+## Public release confirmation
+
+- [x] GitHub repository public; tag v1.0.0 published at 16:27:04 UTC on December 21, 2026.
+- [x] Four assets present with expected SHA-256 digests and uploaded state.
+- [x] GitHub pre-release label observed; not changed.
+
+Publication does not certify the source archive or clear separate asset rights. Do not upload the superseded source candidate or the protected recovery checkpoints.
