@@ -2,12 +2,12 @@
 
 A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew, inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
-Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
+Developed by **Ryonsagain with AI assistance**.
 
 **Title ID:** PPSA99007  
 **Version:** v1.0.0 (planned public release)  
 **Status:** RC3B — hardware accepted and frozen; release preparation  
-**Target public launch:** January 1, 2027
+**Target public launch:** As soon as publication requirements are satisfied
 
 ## Features
 
@@ -15,7 +15,9 @@ Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://
 - Single, versus and double play
 - Customizable player modifiers and persistent profiles
 - Mappable controls and L-TEK USB dance-pad support
-- Optional GrooveStats integration
+- Optional GrooveStats integration (disabled by default)
+- Song management and downloading, workout tracking and animated menus
+- Multiple noteskins, including Starlight v1.0
 - 1080p output
 - Cubezzzz — a spinning-cube Easter egg celebrating the original graphics prototype
 
@@ -25,7 +27,14 @@ Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://
 
 ## Downloads and installation
 
-Release downloads, SHA-256 checksums, installation instructions and verified firmware compatibility will be provided following release preflight.
+Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. Public downloads are pending.
+
+- [Installation guide](INSTALL.md)
+- [Final ZIP checksum](checksums/Homebrew-Mania-PS5-v1.0.0.zip.sha256)
+- [Draft release notes](docs/releases/v1.0.0-release-notes.md)
+- [Changelog](CHANGELOG.md)
+- [Build recovery guide](BUILD.md)
+- [Release checklist](RELEASE-CHECKLIST.md)
 
 ## Related project
 
@@ -33,7 +42,7 @@ Release downloads, SHA-256 checksums, installation instructions and verified fir
 
 ## Credits and licensing
 
-Development: Ryonsagain, with AI assistance. Upstream projects include StepMania, ITGmania and Simply Love. Complete attribution, applicable licenses and source distribution details are pending verification before public release.
+Development: Ryonsagain, with AI assistance. Project licensing direction: GPL-3.0-or-later. See [GPL v3 license](LICENSE), [credits](CREDITS.md) and [draft third-party notices](THIRD_PARTY_NOTICES.md). Corresponding source completeness, USB dependency provenance and separate asset redistribution permissions remain under review.
 
 ## Upstream projects and acknowledgments
 
