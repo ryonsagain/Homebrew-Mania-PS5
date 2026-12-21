@@ -1,6 +1,8 @@
 # Homebrew Mania — PS5
 
-Native PlayStation 5 rhythm game developed by **Ryonsagain** with AI assistance.
+A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew, inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
+
+Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
 **Title ID:** PPSA99007  
 **Status:** RC2 — release preparation  
@@ -26,3 +28,11 @@ Release downloads, SHA-256 checksums, installation instructions and verified fir
 ## Credits and licensing
 
 Development: Ryonsagain, with AI assistance. Upstream projects include StepMania, ITGmania and Simply Love. Complete attribution, applicable licenses and source distribution details are pending verification before public release.
+
+## Upstream projects and acknowledgments
+
+- [StepMania](https://github.com/stepmania/stepmania) — foundational four-panel rhythm game, chart formats and gameplay conventions. [Website](https://www.stepmania.com/).
+- [ITGmania](https://github.com/itgmania/itgmania) — gameplay, timing and evaluation reference. [Website](https://www.itgmania.com/).
+- [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference.
+
+Thank you to the developers, artists and contributors of these projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
