@@ -35,4 +35,8 @@ The source candidate is private review material, not a certified corresponding-s
 
 ## Private release draft
 
-Stage the verified publication ZIP and Source Review R2 archive with their SHA-256 sidecars in a private v1.0.0 draft. This does not complete the public release checklist or certify the source archive. Do not upload the superseded source candidate or the protected recovery checkpoints.
+- [x] Private draft created with tag `v1.0.0` and all four attachments uploaded (December 21, 2026).
+- [x] GitHub asset SHA-256 digests match both locally verified archives and the expected checksum sidecar contents.
+- [x] Repository confirmed private and release confirmed unpublished.
+
+This does not complete the public release checklist or certify the source archive. Do not upload the superseded source candidate or the protected recovery checkpoints.
