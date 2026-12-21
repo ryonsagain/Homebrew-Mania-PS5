@@ -5,8 +5,8 @@ A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew,
 Developed by **Ryonsagain with AI assistance**.
 
 **Permanent title ID:** PPSA99707  
-**Previously published version:** [v1.0.0](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.0)  
-**Status:** v1.0.1 metadata-only update (PPSA99707) hardware-accepted by the developer; publication pending. v1.0.0 uses legacy PPSA99007, which conflicts with Yamagi Quake II. Prefer v1.0.1 once published.  
+**Version:** [v1.0.1](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.1)  
+**Status:** v1.0.1 metadata-only update (PPSA99707) published and hardware-accepted by the developer. v1.0.0 uses legacy PPSA99007, which conflicts with Yamagi Quake II; use v1.0.1.  
 **Released:** December 21, 2026
 
 ## Features
@@ -27,16 +27,16 @@ Developed by **Ryonsagain with AI assistance**.
 
 ## Downloads and installation
 
-Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. Download the game and source review archive from the [v1.0.0 release](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.0).
+Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. Download the game from the [v1.0.1 release](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.1). The source review archive remains available at v1.0.0; the executable is unchanged.
 
-- [Download game ZIP](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0.zip)
+- [Download game ZIP](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.1/Homebrew-Mania-PS5-v1.0.1.zip)
 - [Download source review R2](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz)
 - [v1.0.1 update notes](docs/releases/v1.0.1.md)
 - [Installation guide](INSTALL.md)
 - [Publication candidate validation](docs/releases/v1.0.0-validation.md)
 - [Source review R2 checksum](checksums/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz.sha256)
-- [Final ZIP checksum](checksums/Homebrew-Mania-PS5-v1.0.0.zip.sha256)
-- [Release notes](docs/releases/v1.0.0-launch-notes.md)
+- [Game ZIP checksum](checksums/Homebrew-Mania-PS5-v1.0.1.zip.sha256)
+- [Initial release notes](docs/releases/v1.0.0-launch-notes.md)
 - [Changelog](CHANGELOG.md)
 - [Build recovery guide](BUILD.md)
 - [Release checklist](RELEASE-CHECKLIST.md)

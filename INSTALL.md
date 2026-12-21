@@ -4,7 +4,7 @@ Requires a homebrew-enabled PS5 and a compatible homebrew manager or mounting se
 
 ## v1.0.1 — permanent title ID PPSA99707
 
-1. Download `Homebrew-Mania-PS5-v1.0.1.zip` and its checksum from the project release when published.
+1. Download `Homebrew-Mania-PS5-v1.0.1.zip` and its checksum from the [v1.0.1 release](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.1).
 2. Verify SHA-256: `40cd5081a5dbfdd9efd42d4470353b985106a23f96e06584b44975238d66a665`.
 3. Extract the ZIP, preserving the `PPSA99707` application directory.
 4. Transfer the directory to a location supported by your homebrew mounting setup and launch Homebrew Mania. For the developer's USB setup, `homebrew/PPSA99707` is a working layout.
