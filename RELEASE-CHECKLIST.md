@@ -15,6 +15,7 @@ Target: as soon as publication requirements are satisfied.
 - [x] Developer-reported publication ZIP installation and home-screen launch
 - [x] Traced duplicate legacy application entry to separate PPSA99005 console/USB installation; legacy directory removed from scanned locations and developer reported success
 - [x] Publication candidate checksums and installation/build documentation synchronized (December 21, 2026)
+- [x] Source review R2 cleanup and full archive manifest verified independently on developer machine; SHA-256 matched review copy
 - [x] Preliminary targeted privacy screening performed on earlier staging revision
 
 ## Before public release
@@ -23,7 +24,7 @@ Target: as soon as publication requirements are satisfied.
 - [ ] Resolve third-party asset redistribution permissions and finalize notices
 - [ ] Complete final publication privacy and proprietary-material review
 - [ ] Finalize source archive name and checksum after review
-- [ ] Prepare screenshots and final release notes
+- [ ] Finalize release notes (screenshots optional and deferred)
 - [ ] Upload verified release ZIP, checksum and corresponding source
 - [ ] Verify downloadable artifacts
 - [ ] Obtain developer approval for public release

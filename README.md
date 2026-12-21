@@ -31,6 +31,7 @@ Hardware tested on firmware 13.60; other firmware versions remain unverified. No
 
 - [Installation guide](INSTALL.md)
 - [Publication candidate validation](docs/releases/v1.0.0-validation.md)
+- [Private source review R2 checksum](checksums/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz.sha256)
 - [Final ZIP checksum](checksums/Homebrew-Mania-PS5-v1.0.0.zip.sha256)
 - [Draft release notes](docs/releases/v1.0.0-release-notes.md)
 - [Changelog](CHANGELOG.md)
