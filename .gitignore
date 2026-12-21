@@ -1,0 +1,22 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+# Build outputs and local dependencies
+build/
+.deps/
+*.o
+*.elf
+*.pkg
+*.zip
+*.tar.gz
+# Runtime data
+*.log
+Logs/
+Songs/
+Save/
+Profiles/
+__pycache__/
