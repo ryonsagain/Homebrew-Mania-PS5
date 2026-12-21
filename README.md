@@ -5,7 +5,7 @@ A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew,
 Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
 **Title ID:** PPSA99007  
-**Status:** RC2 — release preparation  
+**Status:** RC3B — hardware accepted; release preparation  
 **Target public launch:** January 1, 2027
 
 ## Features
@@ -16,6 +16,11 @@ Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://
 - Mappable controls and L-TEK USB dance-pad support
 - Optional GrooveStats integration
 - 1080p output
+- Cubezzzz — a spinning-cube Easter egg celebrating the original graphics prototype
+
+## Release candidate
+
+[RC3B validation](docs/releases/RC3B-validation.md) · [SHA-256 checksum](checksums/PPSA99007-Homebrew-Mania-PS5-RC3B-Cubezzzz.zip.sha256)
 
 ## Downloads and installation
 
