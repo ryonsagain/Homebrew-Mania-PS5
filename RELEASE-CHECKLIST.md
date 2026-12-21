@@ -8,7 +8,7 @@ Target: January 1, 2027
 - [x] RC3B SELF packaging and ZIP integrity verified
 - [x] RC3B hardware acceptance (developer-reported)
 - [x] RC3B checksum and validation record committed
-- [ ] Freeze and verify local RC3B source and binary checkpoint
+- [x] Freeze and verify local RC3B source and binary checkpoint
 - [ ] Audit corresponding source and third-party licenses and attribution
 - [ ] Exclude credentials, personal data, proprietary SDK material and unlicensed media
 - [ ] Verify supported firmware and installation instructions
