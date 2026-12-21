@@ -5,7 +5,8 @@ A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew,
 Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
 **Title ID:** PPSA99007  
-**Status:** RC3B — hardware accepted; release preparation  
+**Version:** v1.0.0 (planned public release)  
+**Status:** RC3B — hardware accepted and frozen; release preparation  
 **Target public launch:** January 1, 2027
 
 ## Features
