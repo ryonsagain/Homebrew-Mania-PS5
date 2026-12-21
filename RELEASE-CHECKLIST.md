@@ -28,7 +28,7 @@ Target: as soon as publication requirements are satisfied.
 - [ ] Finalize release notes (screenshots optional and deferred)
 - [ ] Upload verified release ZIP, checksum and corresponding source
 - [ ] Verify downloadable artifacts
-- [ ] Obtain developer approval for public release
+- [x] Developer requested public release on December 21, 2026; this records approval of the release intention, not independent clearance of source or asset rights.
 
 The developer reports that, when asking an upstream contributor for permission to use material from the contributor's project in the PS4 release, the contributor replied that GPL licensing covers everything. The developer also reports that the contributor updated the project's README and documentation after the PS4 launch. The conversation, contributor identity and scope have not been independently verified; music was not explicitly addressed. See THIRD_PARTY_NOTICES.md.
 
