@@ -29,6 +29,10 @@ Target: as soon as publication requirements are satisfied.
 - [ ] Verify downloadable artifacts
 - [ ] Obtain developer approval for public release
 
-The developer reports an ITGmania contributor assisted with PS4 documentation after its first release and approved GPL v3 licensing. This does not independently establish rights to separately licensed assets.
+The developer reports that, when asking an upstream contributor for permission to use material from the contributor's project in the PS4 release, the contributor replied that GPL licensing covers everything. The developer also reports that the contributor updated the project's README and documentation after the PS4 launch. The conversation, contributor identity and scope have not been independently verified; music was not explicitly addressed. See THIRD_PARTY_NOTICES.md.
 
 The source candidate is private review material, not a certified corresponding-source distribution. Keep RC2 as fallback and preserve the accepted RC3B checkpoint. See [validation](docs/releases/v1.0.0-validation.md). Keep the repository private until publication requirements are resolved.
+
+## Private release draft
+
+Stage the verified publication ZIP and Source Review R2 archive with their SHA-256 sidecars in a private v1.0.0 draft. This does not complete the public release checklist or certify the source archive. Do not upload the superseded source candidate or the protected recovery checkpoints.

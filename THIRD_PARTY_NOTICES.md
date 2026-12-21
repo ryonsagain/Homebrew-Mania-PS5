@@ -8,7 +8,7 @@ Developer: Ryonsagain with AI assistance. Intended project license: GPL-3.0-or-l
 - [ITGmania](https://github.com/itgmania/itgmania) — gameplay, timing and evaluation reference.
 - [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference; preserve GPL-3.0-or-later license and original asset notices.
 
-The project developer reports that an ITGmania contributor contributed to the PS4 version and approved GPL-3.0 licensing. The exact contribution, identity and scope of permission have not yet been independently documented.
+The developer reports that, when asking an upstream contributor for permission to use material from the contributor's project in the PS4 release, the contributor replied that GPL licensing covers everything. The developer also reports that the contributor updated the project's README and documentation after the PS4 launch. The conversation, contributor identity and scope have not been independently verified; music was not explicitly addressed.
 
 ## PS5 dependency inventory
 
