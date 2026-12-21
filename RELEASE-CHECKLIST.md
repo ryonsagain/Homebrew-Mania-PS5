@@ -1,28 +1,33 @@
 # Homebrew Mania PS5 v1.0.0 release checklist
 
-Target: as soon as publication requirements are satisfied (developer requested immediate release December 20, 2026, local time).
+Target: as soon as publication requirements are satisfied.
 
-- [x] Private repository initialized
-- [x] README and upstream acknowledgments
-- [x] RC2 checkpoint and release ZIP verified
-- [x] RC3B SELF packaging and ZIP integrity verified
+## Completed
+
+- [x] Private repository, README, acknowledgments and GPL v3 license
+- [x] RC2 fallback and protected RC3B checkpoint verified
 - [x] RC3B hardware acceptance (developer-reported, firmware 13.60)
-- [x] RC3B checksum and validation record committed
-- [x] Freeze and verify local RC3B source and binary checkpoint
-- [x] Final v1.0.0 ZIP verified byte-identical to RC3B
-- [x] GPL v3 license text committed; GPL-3.0-or-later licensing direction confirmed by developer
-- [x] Private R3 source recovery archive verified (172 MB, December 21 local time)
+- [x] Validated USB link-only stub replacement and byte-identical relinking with existing objects
+- [x] Portable main-game source preparation and compilation
+- [x] Portable FFmpeg configuration and linker/conversion recipes validated
+- [x] Private source publication candidate archived and integrity verified
+- [x] Publication ZIP verified after removing inherited diagnostic home-screen audio; all remaining archive entries unchanged
+- [x] Developer-reported publication ZIP installation and home-screen launch
+- [x] Traced duplicate legacy application entry to separate PPSA99005 console/USB installation; legacy directory removed from scanned locations and developer reported success
+- [x] Publication candidate checksums and installation/build documentation synchronized (December 21, 2026)
 - [x] Preliminary targeted privacy screening performed on earlier staging revision
-- [x] Local draft installation and build dependency documentation prepared
-- [ ] Establish complete corresponding source and usable build recipes, including USB linking dependency provenance
+
+## Before public release
+
+- [ ] Confirm complete corresponding source and usable build recipes; independent source-only build has not been demonstrated, and exact installed SDK provenance remains unverified
 - [ ] Resolve third-party asset redistribution permissions and finalize notices
 - [ ] Complete final publication privacy and proprietary-material review
-- [ ] Synchronize final source and installation documentation
+- [ ] Finalize source archive name and checksum after review
 - [ ] Prepare screenshots and final release notes
 - [ ] Upload verified release ZIP, checksum and corresponding source
 - [ ] Verify downloadable artifacts
-- [ ] Approve public release
+- [ ] Obtain developer approval for public release
 
-Developer reports an ITGmania contributor assisted with PS4 documentation after its first release and approved GPL v3 licensing. This does not independently establish rights to separately licensed assets.
+The developer reports an ITGmania contributor assisted with PS4 documentation after its first release and approved GPL v3 licensing. This does not independently establish rights to separately licensed assets.
 
-The R3 archive is private recovery material, not a certified corresponding-source distribution. SDK recipe v0.42 is pinned, but installed provenance and USB stub generation remain unverified. Keep RC2 as fallback and preserve the accepted RC3B candidate. Keep the repository private until publication requirements are resolved.
+The source candidate is private review material, not a certified corresponding-source distribution. Keep RC2 as fallback and preserve the accepted RC3B checkpoint. See [validation](docs/releases/v1.0.0-validation.md). Keep the repository private until publication requirements are resolved.

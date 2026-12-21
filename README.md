@@ -6,7 +6,7 @@ Developed by **Ryonsagain with AI assistance**.
 
 **Title ID:** PPSA99007  
 **Version:** v1.0.0 (planned public release)  
-**Status:** RC3B — hardware accepted and frozen; release preparation  
+**Status:** RC3B executable — hardware accepted and frozen; v1.0.0 publication candidates verified locally  
 **Target public launch:** As soon as publication requirements are satisfied
 
 ## Features
@@ -30,6 +30,7 @@ Developed by **Ryonsagain with AI assistance**.
 Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. Public downloads are pending.
 
 - [Installation guide](INSTALL.md)
+- [Publication candidate validation](docs/releases/v1.0.0-validation.md)
 - [Final ZIP checksum](checksums/Homebrew-Mania-PS5-v1.0.0.zip.sha256)
 - [Draft release notes](docs/releases/v1.0.0-release-notes.md)
 - [Changelog](CHANGELOG.md)
@@ -42,7 +43,7 @@ Hardware tested on firmware 13.60; other firmware versions remain unverified. No
 
 ## Credits and licensing
 
-Development: Ryonsagain, with AI assistance. Project licensing direction: GPL-3.0-or-later. See [GPL v3 license](LICENSE), [credits](CREDITS.md) and [draft third-party notices](THIRD_PARTY_NOTICES.md). Corresponding source completeness, USB dependency provenance and separate asset redistribution permissions remain under review.
+Development: Ryonsagain, with AI assistance. Project licensing direction: GPL-3.0-or-later. See [GPL v3 license](LICENSE), [credits](CREDITS.md) and [draft third-party notices](THIRD_PARTY_NOTICES.md). A regenerated USB link-only stub has been validated. Complete corresponding source, other dependency provenance and separate asset redistribution permissions remain under review.
 
 ## Upstream projects and acknowledgments
 

@@ -22,8 +22,10 @@ Preserve original license texts, copyright notices and applicable corresponding 
 - Lua 5.1.1, miniz, minimp3, dr_wav, stb_image, TinySHA1 and QR Code generator.
 - Fonts and other bundled assets: preserve original notices and verify provenance.
 
+The original USB linking stub is excluded from source publication. A generated link-only replacement with 61 matching exported symbols reproduced the original release executable using existing objects (see BUILD.md). Exact installed SDK provenance and complete source review are still pending.
+
 ## Assets and release status
 
-No playable song packs are intended in the PS5 release. Menu audio and visual assets require their own applicable permissions. Inherited PS4 assets are not automatically cleared by GPL licensing of the game code. Preserve original Simply Love attribution files and Starlight credits (Luna / ChatGPT by OpenAI and Ryonsagain).
+No playable song packs are intended in the PS5 release. The inherited diagnostic home-screen audio (`sce_sys/snd0.at9`) was removed from the binary publication candidate; all other ZIP entries were verified unchanged. Menu audio and visual assets require their own applicable permissions. Inherited PS4 assets are not automatically cleared by GPL licensing of the game code. Preserve original Simply Love attribution files and Starlight credits (Luna / ChatGPT by OpenAI and Ryonsagain).
 
 This is a release-preparation inventory, not a complete license bundle or certification of redistribution rights. Corresponding source completeness, asset permissions and final publication review remain pending.
