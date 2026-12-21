@@ -4,9 +4,9 @@ A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew,
 
 Developed by **Ryonsagain with AI assistance**.
 
-**Title ID:** PPSA99007  
-**Version:** [v1.0.0](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.0)  
-**Status:** Public release (GitHub pre-release label), based on the hardware-tested RC3B executable  
+**Permanent title ID:** PPSA99707  
+**Previously published version:** [v1.0.0](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.0)  
+**Status:** v1.0.1 metadata-only update (PPSA99707) hardware-accepted by the developer; publication pending. v1.0.0 uses legacy PPSA99007, which conflicts with Yamagi Quake II. Prefer v1.0.1 once published.  
 **Released:** December 21, 2026
 
 ## Features
@@ -31,6 +31,7 @@ Hardware tested on firmware 13.60; other firmware versions remain unverified. No
 
 - [Download game ZIP](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0.zip)
 - [Download source review R2](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz)
+- [v1.0.1 update notes](docs/releases/v1.0.1.md)
 - [Installation guide](INSTALL.md)
 - [Publication candidate validation](docs/releases/v1.0.0-validation.md)
 - [Source review R2 checksum](checksums/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz.sha256)

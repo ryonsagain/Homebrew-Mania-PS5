@@ -1,13 +1,17 @@
-# Homebrew Mania PS5 v1.0.0 — installation draft
+# Homebrew Mania PS5 — installation
 
-Requires a homebrew-enabled PS5 and a compatible homebrew manager or mounting setup (for example, Itemzflow). Firmware 13.60 was hardware-tested by the developer; other firmware versions are not validated.
+Requires a homebrew-enabled PS5 and a compatible homebrew manager or mounting setup. Firmware 13.60 was hardware-tested by the developer; other firmware versions are not validated.
 
-Once the release is published:
+## v1.0.1 — permanent title ID PPSA99707
 
-1. Download Homebrew-Mania-PS5-v1.0.0.zip and its checksum from the official project release.
-2. Verify SHA-256 against `6c95f47153312eca28c667f5856372abd64bc748db538b7dc451e0ca7dce1b58`.
-3. Extract the ZIP, preserving the PPSA99007 application directory.
-4. Transfer the directory to a location supported by your homebrew mounting setup and launch Homebrew Mania (PPSA99007). For the developer's USB setup, `homebrew/PPSA99007` is a working layout. Back up and move any old PPSA99005 development/test application folders off the USB and out of scanned homebrew locations before removing their unwanted home-screen entries. Keep PPSA99007 intact.
+1. Download `Homebrew-Mania-PS5-v1.0.1.zip` and its checksum from the project release when published.
+2. Verify SHA-256: `40cd5081a5dbfdd9efd42d4470353b985106a23f96e06584b44975238d66a665`.
+3. Extract the ZIP, preserving the `PPSA99707` application directory.
+4. Transfer the directory to a location supported by your homebrew mounting setup and launch Homebrew Mania. For the developer's USB setup, `homebrew/PPSA99707` is a working layout.
 5. Supply your own compatible song files. No playable songs or song packs are included.
 
-GrooveStats is optional and disabled by default. The release is not yet public. Installation paths depend on the user's setup.
+## Migrating from v1.0.0
+
+The original PPSA99007 ID is also used by Yamagi Quake II. Back up and move only the old Homebrew Mania PPSA99007 application folder out of scanned homebrew locations. Do not remove a different application using that ID. Preserve existing profile, song and other player data. Do not assume system-managed saves automatically migrate to a new title ID. The older PPSA99005 diagnostic title is not part of the release.
+
+GrooveStats is optional and disabled by default. The v1.0.1 update is developer hardware-accepted, with the same executable as v1.0.0.
