@@ -29,3 +29,7 @@ The original USB linking stub is excluded from source publication. A generated l
 No playable song packs are intended in the PS5 release. The inherited diagnostic home-screen audio (`sce_sys/snd0.at9`) was removed from the binary publication candidate; all other ZIP entries were verified unchanged. Menu audio and visual assets require their own applicable permissions. Inherited PS4 assets are not automatically cleared by GPL licensing of the game code. Preserve original Simply Love attribution files and Starlight credits (Luna / ChatGPT by OpenAI and Ryonsagain).
 
 This is a release-preparation inventory, not a complete license bundle or certification of redistribution rights. Corresponding source completeness, asset permissions and final publication review remain pending.
+
+## Verified audio provenance and source cross-reference
+
+The [targeted final review](docs/releases/v1.0.0-targeted-review.md) identifies the actual bundled audio (14 exact upstream OGG matches plus an earlier Arrows loop); no match to the SRPG10 menu track. Preserve the individual upstream music credits. Identity matching is distinct from permission, and this review neither certifies corresponding source nor clears separate asset rights.

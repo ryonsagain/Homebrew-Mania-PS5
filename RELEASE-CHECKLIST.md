@@ -17,6 +17,7 @@ Target: as soon as publication requirements are satisfied.
 - [x] Publication candidate checksums and installation/build documentation synchronized (December 21, 2026)
 - [x] Source review R2 cleanup and full archive manifest verified independently on developer machine; SHA-256 matched review copy
 - [x] Preliminary targeted privacy screening performed on earlier staging revision
+- [x] Actual uploaded binary CRC, executable and libc identity, targeted runtime-data/PEM screening, current upstream audio identity comparison and candidate game-object source cross-reference (see [targeted final review](docs/releases/v1.0.0-targeted-review.md))
 
 ## Before public release
 
