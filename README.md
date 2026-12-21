@@ -36,3 +36,13 @@ Development: Ryonsagain, with AI assistance. Upstream projects include StepMania
 - [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference.
 
 Thank you to the developers, artists and contributors of these projects. Homebrew Mania is an independent homebrew project, not an official release of these projects. Third-party code and assets remain subject to their respective licenses; these acknowledgments do not replace required license notices or source obligations.
+
+## Featured noteskin — Starlight v1.0
+
+An original noteskin created for Homebrew Mania.
+
+- **Original noteskin design:** Luna (ChatGPT by OpenAI)
+- **Homebrew Mania developer:** Ryonsagain
+- **Creative collaboration:** Ryonsagain & Luna
+
+Independent community project. No official OpenAI sponsorship is implied.
