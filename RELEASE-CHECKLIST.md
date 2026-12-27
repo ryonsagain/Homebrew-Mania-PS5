@@ -1,6 +1,6 @@
 # Homebrew Mania PS5 v1.0.0 release checklist
 
-Public release published December 21, 2026, with GitHub pre-release label.
+Historical checklist for v1.0.0, published December 21, 2026, with GitHub pre-release label. The current recommended version is [v1.0.2](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.2); the historical validation below does not certify its changed executable or complete source.
 
 ## Completed
 
@@ -24,7 +24,7 @@ Public release published December 21, 2026, with GitHub pre-release label.
 - [ ] Confirm complete corresponding source and usable build recipes; independent source-only build has not been demonstrated, and exact installed SDK provenance remains unverified
 - [ ] Resolve third-party asset redistribution permissions and finalize notices
 - [ ] Complete final publication privacy and proprietary-material review
-- [ ] Finalize source archive name and checksum after review
+- [x] Historical source review R2 published with its checksum; final corresponding-source completeness remains open
 - [x] Public-format release notes prepared (screenshots optional and deferred)
 - [x] Verified game ZIP, source review R2 and both checksum sidecars publicly listed; corresponding-source completeness remains unverified
 - [x] Release asset digests verified against local artifacts via GitHub metadata; no independent anonymous re-download performed
