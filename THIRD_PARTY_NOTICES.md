@@ -2,6 +2,8 @@
 
 Developer: Ryonsagain with AI assistance. Intended project license: GPL-3.0-or-later, consistent with the PS4 project. Third-party components retain their respective licenses.
 
+This inventory documents the historical v1.0.0 release. The recommended [v1.0.2 release](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.2) includes gameplay/library changes; its matching source and dependency inventory have not been independently verified.
+
 ## Upstream acknowledgments
 
 - [StepMania](https://github.com/stepmania/stepmania) — chart formats and gameplay conventions.
