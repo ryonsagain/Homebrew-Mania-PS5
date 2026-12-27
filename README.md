@@ -5,9 +5,9 @@ A native hardware-accelerated four-panel rhythm game for PlayStation 5 homebrew,
 Developed by **Ryonsagain with AI assistance**.
 
 **Permanent title ID:** PPSA99707  
-**Version:** [v1.0.1](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.1)  
-**Status:** v1.0.1 metadata-only update (PPSA99707) published and hardware-accepted by the developer. v1.0.0 uses legacy PPSA99007, which conflicts with Yamagi Quake II; use v1.0.1.  
-**Released:** December 21, 2026
+**Version:** [v1.0.2 — recommended](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.2)  
+**Status:** Public release, tested on PS5 hardware. Up to 20,000 songs supported (up from 512); full-capacity stress testing remains pending.  
+**Initial release:** December 21, 2026
 
 ## Features
 
@@ -17,25 +17,29 @@ Developed by **Ryonsagain with AI assistance**.
 - Mappable controls and L-TEK USB dance-pad support
 - Optional GrooveStats integration (disabled by default)
 - Song management and downloading, workout tracking and animated menus
+- Dynamic song library allocation and expanded song wheel/sorting capacity: up to 20,000 songs
+- Automatic permission repair for existing song folders and corrected permissions for downloaded packs
 - Multiple noteskins, including Starlight v1.0
 - 1080p output
 - Cubezzzz — a spinning-cube Easter egg celebrating the original graphics prototype
 
 ## Release and validation
 
-[RC3B validation](docs/releases/RC3B-validation.md) · [SHA-256 checksum](checksums/PPSA99007-Homebrew-Mania-PS5-RC3B-Cubezzzz.zip.sha256)
+[Current release notes and checksums](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.2) · [Historical RC3B validation](docs/releases/RC3B-validation.md)
 
 ## Downloads and installation
 
-Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. Download the game from the [v1.0.1 release](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.1). The source review archive remains available at v1.0.0; the executable is unchanged.
+Hardware tested on firmware 13.60; other firmware versions remain unverified. No playable songs or song packs are included. **Download v1.0.2 for the expanded song library and permission fixes.** Install over the previous PPSA99707 version without uninstalling; back up your player data first. The original v1.0.0 used legacy PPSA99007, which conflicts with Yamagi Quake II. v1.0.1 fixed that title ID; both are historical releases.
 
-- [Download game ZIP](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.1/Homebrew-Mania-PS5-v1.0.1.zip)
-- [Download source review R2](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz)
-- [v1.0.1 update notes](docs/releases/v1.0.1.md)
+The v1.0.0 source review R2 archive remains available for the original executable and the packaging-only v1.0.1 update. It does not represent the changed v1.0.2 executable; matching v1.0.2 corresponding source and build instructions are not currently listed as release assets.
+
+- [Download v1.0.2 game ZIP](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.2/Homebrew-Mania-PS5-v1.0.2.zip)
+- [v1.0.2 SHA-256 checksum](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.2/Homebrew-Mania-PS5-v1.0.2.zip.sha256)
+- [Download historical v1.0.0 source review R2](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/download/v1.0.0/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz)
+- [Historical v1.0.1 update notes](docs/releases/v1.0.1.md)
 - [Installation guide](INSTALL.md)
 - [Publication candidate validation](docs/releases/v1.0.0-validation.md)
 - [Source review R2 checksum](checksums/Homebrew-Mania-PS5-v1.0.0-Source-Review-R2.tar.gz.sha256)
-- [Game ZIP checksum](checksums/Homebrew-Mania-PS5-v1.0.1.zip.sha256)
 - [Initial release notes](docs/releases/v1.0.0-launch-notes.md)
 - [Changelog](CHANGELOG.md)
 - [Build recovery guide](BUILD.md)
