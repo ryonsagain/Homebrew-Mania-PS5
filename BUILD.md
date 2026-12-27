@@ -1,6 +1,8 @@
 # Homebrew Mania PS5 v1.0.0 — build recovery guide
 
-Developer: Ryonsagain. Title ID: PPSA99007. Baseline: RC3B-Cubezzzz.
+Developer: Ryonsagain. Historical title ID: PPSA99007. Baseline: RC3B-Cubezzzz.
+
+This guide documents the original v1.0.0 recovery baseline, not a build procedure for the recommended [v1.0.2 release](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.2) (PPSA99707).
 
 Historical environment: Linux Mint x86-64, LLVM/Clang 18, PS5 Payload SDK, Python 3, CMake, Meson, Ninja and Make.
 
@@ -12,4 +14,4 @@ Private source staging preserves historical native compile/link/convert recipes,
 
 Additional validation: staged game source preparation and compilation passed (the rebuilt object had 521 matching sections and one differing string section attributed to a source-path difference). Portable FFmpeg configuration passed; a complete dependency rebuild was not performed. A generated linker group and portable link/conversion templates reproduced the release ELF and SELF byte-for-byte using existing release objects. See [publication candidate validation](docs/releases/v1.0.0-validation.md).
 
-This is a draft recovery guide, not a verified clean build procedure. Corresponding source publication is pending. See THIRD_PARTY_NOTICES.md.
+This is a draft recovery guide, not a verified clean build procedure. The historical [v1.0.0 source review R2](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases/tag/v1.0.0) is public; completeness and independent rebuild remain unverified. Matching v1.0.2 corresponding source/build materials are not currently listed as release assets. See THIRD_PARTY_NOTICES.md.
