@@ -41,9 +41,10 @@ Hardware tested on firmware 13.60; other firmware versions remain unverified. No
 - [Build recovery guide](BUILD.md)
 - [Release checklist](RELEASE-CHECKLIST.md)
 
-## Related project
+## Related projects
 
-[Homebrew Mania for PS4](https://github.com/ryonsagain/Homebrew-Mania)
+- [Homebrew Mania for PS3](https://github.com/ryonsagain/Homebrew-Mania-PS3) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
+- [Homebrew Mania for PS4](https://github.com/ryonsagain/Homebrew-Mania) — [Releases](https://github.com/ryonsagain/Homebrew-Mania/releases)
 
 ## Credits and licensing
 
